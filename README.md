@@ -1,30 +1,30 @@
-Simple Pendulum Simulation Using the Fourth-Order Runge–Kutta Method (RK4)
+# Simple Pendulum Simulation Using the Fourth-Order Runge–Kutta Method (RK4)
 
-Project Overview
+## Project Overview
 
 This project simulates the motion of a simple pendulum by numerically solving its nonlinear equation of motion using the fourth-order Runge–Kutta (RK4) method in Python.
 
 The equation of motion is:
 
-[
+$$
 \frac{d^2\theta}{dt^2}=-\frac{g}{L}\sin\theta
-]
+$$
 
 To implement the RK4 method, the second-order differential equation is converted into two coupled first-order differential equations by defining:
 
-[
+$$
 u=\theta,\qquad v=\frac{d\theta}{dt}
-]
+$$
 
 The resulting system is:
 
-[
+$$
 \frac{du}{dt}=v
-]
+$$
 
-[
+$$
 \frac{dv}{dt}=-\frac{g}{L}\sin u
-]
+$$
 
 These equations are solved numerically using RK4 to calculate the angular displacement and angular velocity at successive time steps.
 ## Objectives
@@ -59,11 +59,11 @@ The simulation was performed using the following parameters:
 
 To evaluate the numerical solution, the simulated period was compared with the nonlinear analytical prediction:
 
-\[
+$$
 T=4\sqrt{\frac{L}{g}}K\left(\sin\frac{\theta_0}{2}\right)
-\]
+$$
 
-where \(K\) is the complete elliptic integral of the first kind and \(\theta_0\) is the initial angular displacement.
+where $K$ is the complete elliptic integral of the first kind and $\theta_0$ is the initial angular displacement.
 
 The analytical period was calculated as approximately **1.641973 s**.
 
